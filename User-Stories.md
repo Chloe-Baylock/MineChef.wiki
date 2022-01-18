@@ -34,7 +34,7 @@
     * From my profile page
         * In case I grow older and regret the posts I made in my younger days
 
-#Profile
+# Profile
 ## Viewing Profiles
 * As a logged in or logged out user I want to view users' profile pages
 ## Create Profile
