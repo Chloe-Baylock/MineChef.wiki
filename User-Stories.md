@@ -87,13 +87,13 @@
         * If my opinion changes after reading the post
 
 
-## Friends
-### A logged in user might want to add friends
+### Friends
+* A logged in user might want to add friends
 
 
-## Messaging
-### A logged in user might want to message their friends
+### Messaging
+* A logged in user might want to message their friends
 
 
-## Minesweeper
-### A logged in or logged out user might want to play minesweeper
+### Minesweeper
+* A logged in or logged out user might want to play minesweeper
