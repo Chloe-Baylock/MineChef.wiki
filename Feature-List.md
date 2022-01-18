@@ -6,7 +6,7 @@
 * Logged in users are redirected to the home page.
 * There is a Demo Login to display the functionality of Mine Chef from the perspective of a logged in user
 
-#2. Profile Page
+# 2. Profile Page
 * When a user creates an account a profile page is generated
 * The logged in creator of the profile page can edit their profile
 * A logged in user may delete their account
@@ -15,21 +15,21 @@
     * The total number of upvotes that user's posts have received
     * When logged in, the viewer may send a friend request to the profile's owner
 
-#3. Posts
+# 3. Posts
 * A logged in user may create a post about minesweeper
     * Any user can view this post
     * Logged in users can upvote or downvote the post
     * The post will display a cumulative vote score
     * When logged in, the poster may edit or delete their post
 
-#4. Votes (bonus)
+# 4. Votes (bonus)
 * All posts display a score (the difference between upvotes and downvotes)
     * A logged in user may upvote (+1) or downvote (-1) a post
     * A logged in user may cancel their vote by voting the same way on the same post a second time
 * All users can view a posts vote score
 * Logged out users cannot vote
 
-#5 Friends (bonus)
+# 5 Friends (bonus)
 * If a logged in user has at least one friend, friend information is displayed in a minimized panel at the bottom of every page
 * A user's friend panel includes
     * The number of friends they have online at this time
