@@ -23,8 +23,8 @@
     * When logged in, the poster may edit or delete their post
 
 # 4. Votes (bonus)
-* All posts display a score (the difference between upvotes and downvotes)
-    * A logged in user may upvote (+1) or downvote (-1) a post
+* All posts display a vote score (the difference between upvotes and downvotes)
+    * A logged in user may upvote (+1 to vote score) or downvote (-1 to vote score) a post
     * A logged in user may cancel their vote by voting the same way on the same post a second time
 * All users can view a posts vote score
 * Logged out users cannot vote
