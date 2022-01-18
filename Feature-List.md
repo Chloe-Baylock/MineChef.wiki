@@ -1,10 +1,10 @@
-# 1. Account Creation, Login, Demo Login, and Logout
+# 1. Account Creation, Login, Logout, and Demo
 * Users can sign up, login, and log out
 * Users cannot log in until they have created an account
 * Users that are not logged in (excluding demo users) do not have full access to the site until they log in
 * Logged in users cannot view the `/login` and /`sign-up` pages
 * Logged in users are redirected to the home page.
-* There is a Demo Login to display the functionality of Mine Chef from the perspective of a logged in user
+* There is a Demo Login option to display the functionality of Mine Chef from the perspective of a logged in user
 
 # 2. Profile Page
 * When a user creates an account a profile page is generated
