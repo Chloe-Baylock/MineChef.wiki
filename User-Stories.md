@@ -86,11 +86,14 @@
     * To upvote, downvote, or neither (cancelling the vote)
         * If my opinion changes after reading the post
 
+
 ## Friends
 ### A logged in user might want to add friends
 
-## messaging
+
+## Messaging
 ### A logged in user might want to message their friends
 
-## minesweeper
+
+## Minesweeper
 ### A logged in or logged out user might want to play minesweeper
