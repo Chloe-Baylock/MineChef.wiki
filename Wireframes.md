@@ -1,5 +1,5 @@
 ## Profile Page `/users/:userId/profile`
-* ![Profile](https://github.com/Chloe-Baylock/MineChef/blob/main/resources/Profile.png?raw=true)
+* ![Profile](https://github.com/Chloe-Baylock/MineChef/blob/main/resources/Profile2.png?raw=true)
 
 ## Posts Page `/posts`
 * ![Posts](https://github.com/Chloe-Baylock/MineChef/blob/main/resources/Posts.png?raw=true)
