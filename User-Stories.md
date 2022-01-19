@@ -86,8 +86,15 @@
     * To upvote, downvote, or neither (cancelling the vote)
         * If my opinion changes after reading the post
 
-### Friends
-* As logged in user I want to be able to add other loggeed in users as friends
+# Friends
+## View Friends
+* As A logged in user I want to be able to see information on my friends
+    * I want to have an easily accessible panel displaying friend information
+        * The panel should include
+            * A list of all my friends
+            * Links to my friends' profile pages
+## Add Friends
+* As logged in user I want to be able to add other logged in users as friends
     * I want to be able to send friend requests
         * I want to see the state of all my requests
             * If they are pending
@@ -100,6 +107,10 @@
             * The panel should include
                 * A list of all my friends
                 * Links to my friends' profile pages
+## Remove Friends
+* As a logged in user I want to be able to unfriend people
+    * So I do not have to be friends with people I do not like anymore
+    * So I can keep my friends list concise
 
 
 # In the Future
