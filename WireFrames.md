@@ -1,4 +1,4 @@
-![Profile Page](https://imgur.com/a/pgRiug9)
+![Profile Page](https://imgur.com/a/pgRiug9.png)
 
 ![](https://imgur.com/a/pgRiug9)
 
