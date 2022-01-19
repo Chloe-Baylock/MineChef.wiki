@@ -47,7 +47,9 @@
     * Change my email
     * Change my description
     * Change my password
+    * Update my profile picture
         * In case any of the provided information changes
+        * To fully customize my profile
 ## Delete Profile
 * As a logged in user, I want to be able to delete my account, thus deleting my profile
 
