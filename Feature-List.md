@@ -39,7 +39,7 @@
 * Logged in users may send friend requests to other logged in users
     * If the friend request is accepted, the user's friend panel will update to reflect this
     * If the friend request is rejected, the users will not be counted as friends
-* Once friends, one friend may unfriend the other, removing the friendship from both sides :(
+* Once friends, one friend may unfriend the other, removing the friendship from both sides
 
 # 5. Direct Messaging (bonus)
 
