@@ -14,6 +14,7 @@
     * Links to each post that user has made
     * The total number of upvotes that user's posts have received
     * When logged in, the viewer may send a friend request to the profile's owner
+    * The user's username, description, and profile picture
 
 # 2. Posts
 * A logged in user may create a post about minesweeper
