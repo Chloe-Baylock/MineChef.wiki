@@ -1,1 +1,1 @@
-![](resources/Profile.png)
+![database schema image](https://github.com/Chloe-Baylock/MineChef/blob/main/resources/Profile.png)
