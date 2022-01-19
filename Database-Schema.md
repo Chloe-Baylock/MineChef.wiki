@@ -6,6 +6,7 @@
 | email | varchar | unique, not null |
 | hashed_password | varchar | not null |
 | description | text |  |
+| pfp_url | text | |
 
 
 # `posts`
@@ -35,4 +36,4 @@
 | is_pending | bool | not null |
 
 
-![Database](https://github.com/Chloe-Baylock/MineChef/blob/main/resources/Database4.png?raw=true)
+![Database](https://github.com/Chloe-Baylock/MineChef/blob/main/resources/Database5.png?raw=true)
