@@ -1,1 +1,1 @@
-[[C:/Users/Chloe/Pictures/paintyay/MineChef/WireFrames/Profile|ALT TEXT]]
+![](resources/Profile.png)
