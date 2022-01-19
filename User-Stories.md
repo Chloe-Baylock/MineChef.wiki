@@ -86,10 +86,23 @@
     * To upvote, downvote, or neither (cancelling the vote)
         * If my opinion changes after reading the post
 
-# Extras
-
 ### Friends
-* A logged in user might want to add friends
+* As logged in user I want to be able to add other loggeed in users as friends
+    * I want to be able to send friend requests
+        * I want to see the state of all my requests
+            * If they are pending
+            * If they are accepted
+        * I want to know when someone sends me a friend request
+            * I want to be able to accept the request
+            * I want to be able to decline the request
+    * I want to be able to see information on my friends
+        * I want to have an easily accessible panel displaying friend information
+            * The panel should include
+                * A list of all my friends
+                * Links to my friends' profile pages
+
+
+# In the Future
 
 ### Messaging
 * A logged in user might want to message their friends
