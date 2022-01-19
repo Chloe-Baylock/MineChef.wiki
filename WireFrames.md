@@ -1,1 +1,1 @@
-![Profile Page](https://imgur.com/pIlC3aZ)
+[[C:/Users/Chloe/Pictures/paintyay/MineChef/WireFrames/Profile|ALT TEXT]]
