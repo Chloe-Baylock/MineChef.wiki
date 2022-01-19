@@ -33,9 +33,9 @@
 * For logged in users, friend information is displayed in a minimized panel at the bottom of every page
     * Clicking on the panel with expand it
     * A user's friend panel includes
-        * The number of friends they have online at this time
-        * Which friends are online
-        * A link to the friend's profile
+        * The number of friends the user has added
+        * A list of all the user's friends
+        * A link to all the friends' profiles
 * Logged in users may send friend requests to other logged in users
     * If the friend request is accepted, the user's friend panel will update to reflect this
     * If the friend request is rejected, the users will not be counted as friends
