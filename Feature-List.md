@@ -30,11 +30,12 @@
 * Logged out users cannot vote
 
 # 5 Friends (bonus)
-* If a logged in user has at least one friend, friend information is displayed in a minimized panel at the bottom of every page
-* A user's friend panel includes
-    * The number of friends they have online at this time
-    * Which friends are online
-    * A link to the friend's profile
+* For logged in users, friend information is displayed in a minimized panel at the bottom of every page
+    * Clicking on the panel with expand it
+    * A user's friend panel includes
+        * The number of friends they have online at this time
+        * Which friends are online
+        * A link to the friend's profile
 * Logged in users may send friend requests to other logged in users
     * If the friend request is accepted, the user's friend panel will update to reflect this
     * If the friend request is rejected, the users will not be counted as friends
