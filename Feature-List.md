@@ -43,5 +43,5 @@
 
 # 5. Direct Messaging (bonus)
 
-# 6. Actually Can Play Minesweeper (bonus)
+# 6. Minesweeper Game (bonus)
 
