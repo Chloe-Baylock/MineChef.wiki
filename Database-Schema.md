@@ -35,4 +35,4 @@
 | is_pending | bool | not null |
 
 
-![Database](https://github.com/Chloe-Baylock/MineChef/blob/main/resources/Database3.png?raw=true)
+![Database](https://github.com/Chloe-Baylock/MineChef/blob/main/resources/Database4.png?raw=true)
