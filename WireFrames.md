@@ -1,3 +1,6 @@
 ![Profile Page](https://imgur.com/a/pgRiug9)
 
 ![](https://imgur.com/a/pgRiug9)
+
+
+![delete this](https://github.com/dnlflores/aa_group_gamestagram/blob/main/resources/database_schema1.png)
