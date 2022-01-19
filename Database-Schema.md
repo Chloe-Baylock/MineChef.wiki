@@ -31,8 +31,8 @@
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | int | primary key, not null |
-| friend_A_id | int | foreign key, not null |
-| friend_B_id | int | foreign key, not null |
+| sender_id | int | foreign key, not null |
+| receiver_id | int | foreign key, not null |
 | is_pending | bool | not null |
 
 
