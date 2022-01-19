@@ -22,14 +22,14 @@
     * The post will display a cumulative vote score
     * When logged in, the poster may edit or delete their post
 
-# 3. Votes (bonus)
+# 3. Votes
 * All posts display a vote score (the difference between upvotes and downvotes)
     * A logged in user may upvote (+1 to vote score) or downvote (-1 to vote score) a post
     * A logged in user may cancel their vote by voting the same way on the same post a second time
 * All users can view a posts vote score
 * Logged out users cannot vote
 
-# 4 Friends (bonus)
+# 4 Friends
 * For logged in users, friend information is displayed in a minimized panel at the bottom of every page
     * Clicking on the panel with expand it
     * A user's friend panel includes
