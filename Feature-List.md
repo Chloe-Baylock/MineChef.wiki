@@ -6,7 +6,7 @@
 * Logged in users are redirected to the home page.
 * There is a Demo Login option to display the functionality of Mine Chef from the perspective of a logged in user
 
-# Profile Page
+# Profile
 * When a user creates an account a profile page is generated
 * The logged in creator of the profile page can edit their profile
 * A logged in user may delete their account
