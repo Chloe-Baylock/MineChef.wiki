@@ -1,1 +1,0 @@
-![Profile](https://github.com/Chloe-Baylock/MineChef/blob/main/resources/Profile.png?raw=true)
